@@ -1,0 +1,78 @@
+{
+ "animations": [
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "idle",
+   "indices": [],
+   "name": "REINA idle"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "singLEFT",
+   "indices": [],
+   "name": "REINA left"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "singDOWN",
+   "indices": [],
+   "name": "REINA down"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "singUP",
+   "indices": [],
+   "name": "REINA up"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "singRIGHT",
+   "indices": [],
+   "name": "REINA right"
+  }
+ ],
+ "no_antialiasing": false,
+ "image": "characters/REINA",
+ "position": [
+  -40,
+  80
+ ],
+ "healthicon": "reina",
+ "flip_x": false,
+ "healthbar_colors": [
+  255,
+  140,
+  20
+ ],
+ "camera_position": [
+  60,
+  0
+ ],
+ "sing_duration": 4,
+ "scale": 1.0
+}

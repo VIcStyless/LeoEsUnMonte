@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="FUENSANTA.png">
+	<SubTexture name="FUEN idle0000" x="0" y="0" width="183" height="422" frameX="-116" frameY="-62" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN idle0001" x="185" y="0" width="171" height="421" frameX="-122" frameY="-69" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN idle0002" x="358" y="0" width="167" height="421" frameX="-124" frameY="-70" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN idle0003" x="527" y="0" width="177" height="421" frameX="-119" frameY="-66" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN idle0004" x="706" y="0" width="190" height="422" frameX="-112" frameY="-65" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN idle0005" x="898" y="0" width="198" height="422" frameX="-107" frameY="-69" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN idle0006" x="1098" y="0" width="194" height="423" frameX="-109" frameY="-67" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN idle0007" x="1294" y="0" width="183" height="422" frameX="-116" frameY="-62" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN left0000" x="1479" y="0" width="269" height="428" frameX="-151" frameY="-63" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN left0001" x="1750" y="0" width="272" height="428" frameX="-145" frameY="-62" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN left0002" x="2024" y="0" width="258" height="428" frameX="-140" frameY="-61" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN left0003" x="2284" y="0" width="258" height="428" frameX="-140" frameY="-61" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN down0000" x="2544" y="0" width="362" height="400" frameX="-34" frameY="-118" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN down0001" x="2908" y="0" width="332" height="403" frameX="-57" frameY="-108" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN down0002" x="3242" y="0" width="299" height="407" frameX="-80" frameY="-99" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN down0003" x="3543" y="0" width="299" height="407" frameX="-80" frameY="-99" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN up0000" x="3844" y="0" width="203" height="454" frameX="-120" frameY="-15" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN up0001" x="0" y="456" width="198" height="424" frameX="-142" frameY="-48" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN up0002" x="200" y="456" width="204" height="424" frameX="-144" frameY="-50" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN up0003" x="406" y="456" width="204" height="424" frameX="-144" frameY="-50" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN right0000" x="612" y="456" width="309" height="426" frameX="0" frameY="-65" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN right0001" x="923" y="456" width="315" height="426" frameX="0" frameY="-64" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN right0002" x="1240" y="456" width="320" height="425" frameX="0" frameY="-64" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="FUEN right0003" x="1562" y="456" width="320" height="425" frameX="0" frameY="-64" frameWidth="420" frameHeight="520"/>
+</TextureAtlas>

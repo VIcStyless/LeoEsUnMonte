@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+<title>Leo es un Monte</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<meta name="theme-color" content="#e0a030">
+<style>
+  html, body { margin: 0; height: 100%; background: #111318; color: #fff; font-family: system-ui, sans-serif; overflow: hidden; }
+  #unity-canvas { width: 100vw; height: 100vh; display: block; background: #111318; }
+  #pantalla { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+    background: radial-gradient(circle at 50% 35%, #3a2c1c, #111318 70%); z-index: 10; text-align: center; padding: 20px; }
+  #pantalla img { width: 160px; height: 160px; border-radius: 50%; border: 5px solid #e0a030; box-shadow: 0 0 40px #e0a03066; }
+  h1 { margin: 0; font-size: 44px; color: #ffd35a; text-shadow: 0 3px 0 #7a4b10; }
+  .sub { opacity: .8; margin: -8px 0 0; }
+  .barra { width: min(520px, 80vw); height: 14px; background: #ffffff22; border-radius: 7px; overflow: hidden; }
+  .barra > div { height: 100%; width: 0; background: linear-gradient(90deg, #e0a030, #ffd35a); transition: width .2s; }
+  button { font: inherit; font-weight: 700; font-size: 18px; padding: 12px 22px; border-radius: 10px; border: 0; cursor: pointer;
+    background: #e0a030; color: #241505; }
+  button.sec { background: #ffffff1a; color: #fff; }
+  button:disabled { opacity: .5; cursor: default; }
+  #botones { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+  #estado { font-size: 15px; opacity: .85; min-height: 20px; }
+  #local { display: none; max-width: 640px; background: #00000055; padding: 18px 22px; border-radius: 12px; text-align: left; line-height: 1.5; }
+  code { background: #ffffff1a; padding: 1px 6px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<canvas id="unity-canvas" tabindex="-1"></canvas>
+<div id="pantalla">
+  <img src="icon-512.png" alt="">
+  <h1>Leo es un Monte</h1>
+  <p class="sub">«Leo es un monte y la gente escala en ti»</p>
+  <div id="cargando" style="display:none"><div class="barra"><div id="progreso"></div></div></div>
+  <div id="botones">
+    <button id="jugar">▶ Jugar</button>
+    <button id="descargar" class="sec">⬇ Descargar para jugar sin conexión</button>
+    <button id="instalar" class="sec" style="display:none">📲 Instalar como app</button>
+  </div>
+  <div id="estado"></div>
+  <div id="local">
+    <b>Así no se puede abrir directamente</b><br>
+    Los navegadores no dejan ejecutar el juego abriendo este archivo desde la carpeta. Usa el lanzador:<br>
+    • <b>Windows:</b> doble clic en <code>Jugar (Windows).bat</code><br>
+    • <b>Linux / Mac:</b> ejecuta <code>jugar.sh</code><br>
+    • <b>Chromebook:</b> abre la web del juego y pulsa «Descargar para jugar sin conexión» e «Instalar como app»: después funciona sin internet.
+  </div>
+</div>
+<script>
+const BUILD = "Build/Web";
+const $ = id => document.getElementById(id);
+const estado = t => $('estado').textContent = t;
+
+if (location.protocol === 'file:') {
+  $('botones').style.display = 'none'; $('local').style.display = 'block';
+} else {
+  // modo sin conexión (service worker)
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js').then(() => {
+      if (localStorage.getItem('leo-offline') === '1') { $('descargar').textContent = '✔ Disponible sin conexión'; $('descargar').disabled = true; }
+    });
+    navigator.serviceWorker.addEventListener('message', e => {
+      const m = e.data || {};
+      if (m.type === 'progreso') estado(`Descargando para jugar sin conexión: ${m.done} / ${m.total} archivos…`);
+      if (m.type === 'listo') { localStorage.setItem('leo-offline', '1'); estado('¡Listo! Ya puedes jugar sin internet.'); $('descargar').textContent = '✔ Disponible sin conexión'; $('descargar').disabled = true; }
+    });
+  } else $('descargar').style.display = 'none';
+  $('descargar').onclick = async () => {
+    const reg = await navigator.serviceWorker.ready;
+    if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
+    $('descargar').disabled = true; estado('Preparando la descarga (unos 300 MB)…');
+    reg.active.postMessage({ type: 'descargar' });
+  };
+  // instalar como app (Chrome, Edge, Chromebook)
+  let aviso = null;
+  addEventListener('beforeinstallprompt', e => { e.preventDefault(); aviso = e; $('instalar').style.display = ''; });
+  $('instalar').onclick = async () => { if (!aviso) return; aviso.prompt(); await aviso.userChoice; aviso = null; $('instalar').style.display = 'none'; };
+  if (!navigator.onLine) estado('Sin conexión: se usará la copia descargada.');
+}
+
+$('jugar').onclick = () => {
+  $('botones').style.display = 'none'; $('cargando').style.display = ''; estado('Cargando el monte…');
+  const s = document.createElement('script');
+  s.src = BUILD + '.loader.js';
+  s.onload = () => createUnityInstance($('unity-canvas'), {
+    dataUrl: BUILD + '.data.unityweb',
+    frameworkUrl: BUILD + '.framework.js.unityweb',
+    codeUrl: BUILD + '.wasm.unityweb',
+    streamingAssetsUrl: 'StreamingAssets',
+    companyName: 'LeoEsUnMonte', productName: 'Leo es un Monte', productVersion: '1.0',
+  }, p => $('progreso').style.width = (100 * p) + '%').then(inst => {
+    window.unityInstance = inst;
+    $('pantalla').style.display = 'none';
+    $('unity-canvas').focus();
+    if (document.documentElement.requestFullscreen && matchMedia('(display-mode: browser)').matches) {
+      document.documentElement.requestFullscreen().catch(() => {});
+    }
+  }).catch(err => estado('No se pudo cargar el juego: ' + err));
+  s.onerror = () => estado('No se encuentra el juego. ¿Sin conexión y sin descargar?');
+  document.body.appendChild(s);
+};
+</script>
+</body>
+</html>

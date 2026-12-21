@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="menu_options.png">
+	<SubTexture name="options idle0000" x="0" y="0" width="339" height="54" frameX="-27" frameY="-16" frameWidth="408" frameHeight="92"/>
+	<SubTexture name="options idle0001" x="341" y="0" width="339" height="54" frameX="-27" frameY="-16" frameWidth="408" frameHeight="92"/>
+	<SubTexture name="options idle0002" x="682" y="0" width="339" height="54" frameX="-27" frameY="-16" frameWidth="408" frameHeight="92"/>
+	<SubTexture name="options selected0000" x="1023" y="0" width="339" height="54" frameX="-27" frameY="-16" frameWidth="408" frameHeight="92"/>
+	<SubTexture name="options selected0001" x="1364" y="0" width="350" height="56" frameX="-28" frameY="-16" frameWidth="408" frameHeight="92"/>
+	<SubTexture name="options selected0002" x="1716" y="0" width="362" height="57" frameX="-28" frameY="-17" frameWidth="408" frameHeight="92"/>
+</TextureAtlas>

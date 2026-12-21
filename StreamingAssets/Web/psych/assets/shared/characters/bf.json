@@ -1,0 +1,155 @@
+{
+ "animations": [
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "idle",
+   "indices": [],
+   "name": "LEO idle"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "singLEFT",
+   "indices": [],
+   "name": "LEO left"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "singDOWN",
+   "indices": [],
+   "name": "LEO down"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "singUP",
+   "indices": [],
+   "name": "LEO up"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "singRIGHT",
+   "indices": [],
+   "name": "LEO right"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "singLEFTmiss",
+   "indices": [],
+   "name": "LEO left miss"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "singDOWNmiss",
+   "indices": [],
+   "name": "LEO down miss"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "singUPmiss",
+   "indices": [],
+   "name": "LEO up miss"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "singRIGHTmiss",
+   "indices": [],
+   "name": "LEO right miss"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "hey",
+   "indices": [],
+   "name": "LEO hey"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "hurt",
+   "indices": [],
+   "name": "LEO down miss"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "scared",
+   "indices": [],
+   "name": "LEO idle"
+  }
+ ],
+ "no_antialiasing": false,
+ "image": "characters/LEO",
+ "position": [
+  0,
+  230
+ ],
+ "healthicon": "bf",
+ "flip_x": true,
+ "healthbar_colors": [
+  210,
+  40,
+  50
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "sing_duration": 4,
+ "scale": 1.0
+}

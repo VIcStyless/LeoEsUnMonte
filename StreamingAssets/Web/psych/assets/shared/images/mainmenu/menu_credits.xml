@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="menu_credits.png">
+	<SubTexture name="credits idle0000" x="0" y="0" width="331" height="65" frameX="-27" frameY="-5" frameWidth="408" frameHeight="92"/>
+	<SubTexture name="credits idle0001" x="333" y="0" width="331" height="65" frameX="-27" frameY="-5" frameWidth="408" frameHeight="92"/>
+	<SubTexture name="credits idle0002" x="666" y="0" width="331" height="65" frameX="-27" frameY="-5" frameWidth="408" frameHeight="92"/>
+	<SubTexture name="credits selected0000" x="999" y="0" width="331" height="65" frameX="-27" frameY="-5" frameWidth="408" frameHeight="92"/>
+	<SubTexture name="credits selected0001" x="1332" y="0" width="341" height="67" frameX="-28" frameY="-5" frameWidth="408" frameHeight="92"/>
+	<SubTexture name="credits selected0002" x="1675" y="0" width="353" height="68" frameX="-28" frameY="-6" frameWidth="408" frameHeight="92"/>
+</TextureAtlas>

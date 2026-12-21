@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="menu_mods.png">
+	<SubTexture name="mods idle0000" x="0" y="0" width="198" height="54" frameX="-30" frameY="-16" frameWidth="234" frameHeight="92"/>
+	<SubTexture name="mods idle0001" x="200" y="0" width="198" height="54" frameX="-30" frameY="-16" frameWidth="234" frameHeight="92"/>
+	<SubTexture name="mods idle0002" x="400" y="0" width="198" height="54" frameX="-30" frameY="-16" frameWidth="234" frameHeight="92"/>
+	<SubTexture name="mods selected0000" x="600" y="0" width="198" height="54" frameX="-30" frameY="-16" frameWidth="234" frameHeight="92"/>
+	<SubTexture name="mods selected0001" x="800" y="0" width="204" height="56" frameX="-30" frameY="-16" frameWidth="234" frameHeight="92"/>
+	<SubTexture name="mods selected0002" x="1006" y="0" width="204" height="57" frameX="-30" frameY="-17" frameWidth="234" frameHeight="92"/>
+</TextureAtlas>

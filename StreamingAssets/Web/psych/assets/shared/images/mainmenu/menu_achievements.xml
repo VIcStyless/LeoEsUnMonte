@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="menu_achievements.png">
+	<SubTexture name="achievements idle0000" x="0" y="0" width="269" height="54" frameX="-30" frameY="-16" frameWidth="321" frameHeight="92"/>
+	<SubTexture name="achievements idle0001" x="271" y="0" width="269" height="54" frameX="-30" frameY="-16" frameWidth="321" frameHeight="92"/>
+	<SubTexture name="achievements idle0002" x="542" y="0" width="269" height="54" frameX="-30" frameY="-16" frameWidth="321" frameHeight="92"/>
+	<SubTexture name="achievements selected0000" x="813" y="0" width="269" height="54" frameX="-30" frameY="-16" frameWidth="321" frameHeight="92"/>
+	<SubTexture name="achievements selected0001" x="1084" y="0" width="278" height="56" frameX="-30" frameY="-16" frameWidth="321" frameHeight="92"/>
+	<SubTexture name="achievements selected0002" x="1364" y="0" width="287" height="57" frameX="-30" frameY="-17" frameWidth="321" frameHeight="92"/>
+</TextureAtlas>

@@ -1,0 +1,67 @@
+{
+ "animations": [
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "danceLeft",
+   "indices": [],
+   "name": "BILLS izq"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "danceRight",
+   "indices": [],
+   "name": "BILLS dcha"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "sad",
+   "indices": [],
+   "name": "BILLS izq"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "cheer",
+   "indices": [],
+   "name": "BILLS dcha"
+  }
+ ],
+ "no_antialiasing": false,
+ "image": "characters/BILLS",
+ "position": [
+  0,
+  120
+ ],
+ "healthicon": "gf",
+ "flip_x": false,
+ "healthbar_colors": [
+  240,
+  180,
+  180
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "sing_duration": 4,
+ "scale": 1.0
+}

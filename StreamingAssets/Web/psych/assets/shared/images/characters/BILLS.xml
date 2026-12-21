@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="BILLS.png">
+	<SubTexture name="BILLS izq0000" x="0" y="0" width="397" height="504" frameX="-71" frameY="0" frameWidth="560" frameHeight="520"/>
+	<SubTexture name="BILLS izq0001" x="399" y="0" width="394" height="505" frameX="-74" frameY="0" frameWidth="560" frameHeight="520"/>
+	<SubTexture name="BILLS izq0002" x="795" y="0" width="391" height="505" frameX="-77" frameY="0" frameWidth="560" frameHeight="520"/>
+	<SubTexture name="BILLS izq0003" x="1188" y="0" width="390" height="504" frameX="-80" frameY="0" frameWidth="560" frameHeight="520"/>
+	<SubTexture name="BILLS izq0004" x="1580" y="0" width="388" height="501" frameX="-82" frameY="0" frameWidth="560" frameHeight="520"/>
+	<SubTexture name="BILLS izq0005" x="1970" y="0" width="386" height="497" frameX="-84" frameY="0" frameWidth="560" frameHeight="520"/>
+	<SubTexture name="BILLS izq0006" x="2358" y="0" width="382" height="491" frameX="-88" frameY="0" frameWidth="560" frameHeight="520"/>
+	<SubTexture name="BILLS izq0007" x="2742" y="0" width="380" height="484" frameX="-90" frameY="0" frameWidth="560" frameHeight="520"/>
+	<SubTexture name="BILLS dcha0000" x="3124" y="0" width="397" height="504" frameX="-92" frameY="0" frameWidth="560" frameHeight="520"/>
+	<SubTexture name="BILLS dcha0001" x="3523" y="0" width="394" height="505" frameX="-92" frameY="0" frameWidth="560" frameHeight="520"/>
+	<SubTexture name="BILLS dcha0002" x="0" y="507" width="391" height="505" frameX="-92" frameY="0" frameWidth="560" frameHeight="520"/>
+	<SubTexture name="BILLS dcha0003" x="393" y="507" width="391" height="504" frameX="-90" frameY="0" frameWidth="560" frameHeight="520"/>
+	<SubTexture name="BILLS dcha0004" x="786" y="507" width="388" height="501" frameX="-90" frameY="0" frameWidth="560" frameHeight="520"/>
+	<SubTexture name="BILLS dcha0005" x="1176" y="507" width="386" height="497" frameX="-90" frameY="0" frameWidth="560" frameHeight="520"/>
+	<SubTexture name="BILLS dcha0006" x="1564" y="507" width="382" height="491" frameX="-90" frameY="0" frameWidth="560" frameHeight="520"/>
+	<SubTexture name="BILLS dcha0007" x="1948" y="507" width="380" height="484" frameX="-90" frameY="0" frameWidth="560" frameHeight="520"/>
+</TextureAtlas>

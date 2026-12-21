@@ -1,0 +1,53 @@
+{
+ "songs": [
+  [
+   "Leo Monte Funk",
+   "dad",
+   [
+    150,
+    90,
+    220
+   ]
+  ],
+  [
+   "Leo Monte Hardtekk",
+   "reina",
+   [
+    255,
+    140,
+    20
+   ]
+  ],
+  [
+   "Leo Monte Reggaeton",
+   "reina",
+   [
+    255,
+    140,
+    20
+   ]
+  ],
+  [
+   "Leo Vs Fuensanta",
+   "dad",
+   [
+    150,
+    90,
+    220
+   ]
+  ]
+ ],
+ "weekCharacters": [
+  "",
+  "",
+  ""
+ ],
+ "weekBackground": "stage",
+ "storyName": "Leo es un monte",
+ "weekBefore": "",
+ "weekName": "Semana Leo",
+ "startUnlocked": true,
+ "hideStoryMode": false,
+ "hideFreeplay": false,
+ "difficulties": "Normal, Hard"
+}

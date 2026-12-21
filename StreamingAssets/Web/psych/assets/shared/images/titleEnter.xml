@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="titleEnter.png">
+	<SubTexture name="ENTER IDLE0000" x="0" y="0" width="834" height="42" frameX="-96" frameY="-40" frameWidth="1019" frameHeight="140"/>
+	<SubTexture name="ENTER IDLE0001" x="836" y="0" width="834" height="42" frameX="-96" frameY="-40" frameWidth="1019" frameHeight="140"/>
+	<SubTexture name="ENTER IDLE0002" x="1672" y="0" width="834" height="42" frameX="-96" frameY="-40" frameWidth="1019" frameHeight="140"/>
+	<SubTexture name="ENTER IDLE0003" x="2508" y="0" width="834" height="42" frameX="-96" frameY="-40" frameWidth="1019" frameHeight="140"/>
+	<SubTexture name="ENTER IDLE0004" x="0" y="44" width="834" height="42" frameX="-96" frameY="-40" frameWidth="1019" frameHeight="140"/>
+	<SubTexture name="ENTER IDLE0005" x="836" y="44" width="834" height="42" frameX="-96" frameY="-40" frameWidth="1019" frameHeight="140"/>
+	<SubTexture name="ENTER PRESSED0000" x="1672" y="44" width="834" height="42" frameX="-96" frameY="-40" frameWidth="1019" frameHeight="140"/>
+	<SubTexture name="ENTER PRESSED0001" x="2508" y="44" width="834" height="42" frameX="-96" frameY="-40" frameWidth="1019" frameHeight="140"/>
+	<SubTexture name="ENTER PRESSED0002" x="0" y="88" width="834" height="42" frameX="-96" frameY="-40" frameWidth="1019" frameHeight="140"/>
+	<SubTexture name="ENTER PRESSED0003" x="836" y="88" width="834" height="42" frameX="-96" frameY="-40" frameWidth="1019" frameHeight="140"/>
+	<SubTexture name="ENTER FREEZE0000" x="1672" y="88" width="834" height="42" frameX="-96" frameY="-40" frameWidth="1019" frameHeight="140"/>
+</TextureAtlas>

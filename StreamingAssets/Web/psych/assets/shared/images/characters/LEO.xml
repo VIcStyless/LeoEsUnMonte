@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="LEO.png">
+	<SubTexture name="LEO idle0000" x="0" y="0" width="183" height="405" frameX="-116" frameY="-79" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO idle0001" x="185" y="0" width="194" height="405" frameX="-109" frameY="-85" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO idle0002" x="381" y="0" width="198" height="405" frameX="-107" frameY="-86" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO idle0003" x="581" y="0" width="190" height="405" frameX="-112" frameY="-82" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO idle0004" x="773" y="0" width="177" height="406" frameX="-119" frameY="-81" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO idle0005" x="952" y="0" width="167" height="407" frameX="-124" frameY="-84" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO idle0006" x="1121" y="0" width="171" height="407" frameX="-122" frameY="-83" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO idle0007" x="1294" y="0" width="183" height="405" frameX="-116" frameY="-79" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO left0000" x="1479" y="0" width="324" height="413" frameX="-96" frameY="-78" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO left0001" x="1805" y="0" width="328" height="413" frameX="-90" frameY="-77" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO left0002" x="2135" y="0" width="313" height="412" frameX="-85" frameY="-77" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO left0003" x="2450" y="0" width="313" height="412" frameX="-85" frameY="-77" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO left miss0000" x="2765" y="0" width="324" height="413" frameX="-96" frameY="-78" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO left miss0001" x="3091" y="0" width="328" height="413" frameX="-90" frameY="-77" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO left miss0002" x="3421" y="0" width="313" height="412" frameX="-85" frameY="-77" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO left miss0003" x="3736" y="0" width="313" height="412" frameX="-85" frameY="-77" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO down0000" x="0" y="415" width="363" height="381" frameX="0" frameY="-137" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO down0001" x="365" y="415" width="337" height="385" frameX="-8" frameY="-126" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO down0002" x="704" y="415" width="306" height="389" frameX="-20" frameY="-117" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO down0003" x="1012" y="415" width="306" height="389" frameX="-20" frameY="-117" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO down miss0000" x="1320" y="415" width="363" height="381" frameX="0" frameY="-137" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO down miss0001" x="1685" y="415" width="337" height="385" frameX="-8" frameY="-126" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO down miss0002" x="2024" y="415" width="306" height="389" frameX="-20" frameY="-117" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO down miss0003" x="2332" y="415" width="306" height="389" frameX="-20" frameY="-117" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO up0000" x="2640" y="415" width="167" height="439" frameX="-112" frameY="-30" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO up0001" x="2809" y="415" width="194" height="412" frameX="-82" frameY="-60" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO up0002" x="3005" y="415" width="211" height="411" frameX="-65" frameY="-63" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO up0003" x="3218" y="415" width="211" height="411" frameX="-65" frameY="-63" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO up miss0000" x="3431" y="415" width="167" height="439" frameX="-112" frameY="-30" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO up miss0001" x="3600" y="415" width="194" height="412" frameX="-82" frameY="-60" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO up miss0002" x="3796" y="415" width="211" height="411" frameX="-65" frameY="-63" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO up miss0003" x="0" y="856" width="211" height="411" frameX="-65" frameY="-63" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO right0000" x="213" y="856" width="262" height="413" frameX="0" frameY="-78" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO right0001" x="477" y="856" width="267" height="413" frameX="0" frameY="-77" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO right0002" x="746" y="856" width="269" height="412" frameX="-3" frameY="-77" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO right0003" x="1017" y="856" width="269" height="412" frameX="-3" frameY="-77" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO right miss0000" x="1288" y="856" width="262" height="413" frameX="0" frameY="-78" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO right miss0001" x="1552" y="856" width="267" height="413" frameX="0" frameY="-77" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO right miss0002" x="1821" y="856" width="269" height="412" frameX="-3" frameY="-77" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO right miss0003" x="2092" y="856" width="269" height="412" frameX="-3" frameY="-77" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO hey0000" x="2363" y="856" width="220" height="428" frameX="-80" frameY="-56" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO hey0001" x="2585" y="856" width="220" height="429" frameX="-80" frameY="-39" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO hey0002" x="2807" y="856" width="220" height="428" frameX="-80" frameY="-29" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO hey0003" x="3029" y="856" width="220" height="428" frameX="-80" frameY="-29" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO hey0004" x="3251" y="856" width="220" height="429" frameX="-80" frameY="-39" frameWidth="420" frameHeight="520"/>
+	<SubTexture name="LEO hey0005" x="3473" y="856" width="220" height="428" frameX="-80" frameY="-56" frameWidth="420" frameHeight="520"/>
+</TextureAtlas>

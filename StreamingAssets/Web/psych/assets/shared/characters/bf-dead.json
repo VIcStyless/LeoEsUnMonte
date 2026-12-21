@@ -1,0 +1,56 @@
+{
+ "animations": [
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "firstDeath",
+   "indices": [],
+   "name": "LEO muere"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": true,
+   "fps": 24,
+   "anim": "deathLoop",
+   "indices": [],
+   "name": "LEO muerto"
+  },
+  {
+   "offsets": [
+    0,
+    0
+   ],
+   "loop": false,
+   "fps": 24,
+   "anim": "deathConfirm",
+   "indices": [],
+   "name": "LEO revive"
+  }
+ ],
+ "no_antialiasing": false,
+ "image": "characters/LEO_DEAD",
+ "position": [
+  0,
+  230
+ ],
+ "healthicon": "bf",
+ "flip_x": true,
+ "healthbar_colors": [
+  210,
+  40,
+  50
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "sing_duration": 4,
+ "scale": 1.0
+}

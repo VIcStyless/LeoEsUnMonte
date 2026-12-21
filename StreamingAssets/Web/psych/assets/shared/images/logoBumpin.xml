@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="logoBumpin.png">
+	<SubTexture name="logo bumpin0000" x="0" y="0" width="612" height="445" frameX="-105" frameY="-38" frameWidth="820" frameHeight="560"/>
+	<SubTexture name="logo bumpin0001" x="614" y="0" width="601" height="444" frameX="-110" frameY="-37" frameWidth="820" frameHeight="560"/>
+	<SubTexture name="logo bumpin0002" x="1217" y="0" width="593" height="442" frameX="-114" frameY="-37" frameWidth="820" frameHeight="560"/>
+	<SubTexture name="logo bumpin0003" x="1812" y="0" width="589" height="442" frameX="-116" frameY="-37" frameWidth="820" frameHeight="560"/>
+	<SubTexture name="logo bumpin0004" x="2403" y="0" width="586" height="442" frameX="-118" frameY="-37" frameWidth="820" frameHeight="560"/>
+	<SubTexture name="logo bumpin0005" x="2991" y="0" width="586" height="441" frameX="-118" frameY="-37" frameWidth="820" frameHeight="560"/>
+	<SubTexture name="logo bumpin0006" x="0" y="447" width="581" height="441" frameX="-120" frameY="-37" frameWidth="820" frameHeight="560"/>
+	<SubTexture name="logo bumpin0007" x="583" y="447" width="581" height="441" frameX="-120" frameY="-37" frameWidth="820" frameHeight="560"/>
+	<SubTexture name="logo bumpin0008" x="1166" y="447" width="581" height="441" frameX="-120" frameY="-37" frameWidth="820" frameHeight="560"/>
+	<SubTexture name="logo bumpin0009" x="1749" y="447" width="581" height="441" frameX="-120" frameY="-37" frameWidth="820" frameHeight="560"/>
+	<SubTexture name="logo bumpin0010" x="2332" y="447" width="581" height="441" frameX="-120" frameY="-37" frameWidth="820" frameHeight="560"/>
+	<SubTexture name="logo bumpin0011" x="2915" y="447" width="581" height="441" frameX="-120" frameY="-37" frameWidth="820" frameHeight="560"/>
+	<SubTexture name="logo bumpin0012" x="3498" y="447" width="581" height="441" frameX="-120" frameY="-37" frameWidth="820" frameHeight="560"/>
+	<SubTexture name="logo bumpin0013" x="0" y="890" width="581" height="441" frameX="-120" frameY="-37" frameWidth="820" frameHeight="560"/>
+</TextureAtlas>
